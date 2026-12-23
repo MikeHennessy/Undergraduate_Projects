@@ -1,2 +1,2 @@
 # Other_Projects
-Other non-programming projects I have completed, mostly while taking courses at Loyola Marymount University
+Non-programming projects I completed during my time completing a B.S. in Mechanical Engineering at Loyola Marymount University.
